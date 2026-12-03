@@ -1,0 +1,124 @@
+/* ---------- shared ---------- */
+
+.card.block {
+  background: #1c1c1c;
+  color: #fff;
+  border-radius: 12px;
+  padding: 48px;
+  margin: 32px auto;
+  max-width: 960px;
+}
+
+.card .card-row {
+  display: grid;
+  gap: 40px;
+}
+
+.card h4,
+.card h2,
+.card h3 {
+  margin: 0 0 12px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.card p {
+  margin: 0 0 20px;
+  color: #b0b0b0;
+  line-height: 1.6;
+}
+
+.card .card-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #eaeaea;
+  color: #1c1c1c;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.card .card-button:hover {
+  background: #fff;
+}
+
+/* ---------- variant: simple-elegant ---------- */
+
+.card.simple-elegant {
+  max-width: 560px;
+  text-align: center;
+  padding: 80px 48px;
+}
+
+.card.simple-elegant .card-row {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+
+.card.simple-elegant h4 {
+  font-size: 2rem;
+}
+
+.card.simple-elegant .card-button {
+  padding: 10px 24px;
+  border-radius: 999px;       /* pill */
+}
+
+/* ---------- variant: call-to-action ---------- */
+
+.card.call-to-action .card-row {
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.card.call-to-action h4 {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+}
+
+.card.call-to-action .card-button {
+  padding: 14px 24px;
+  border-radius: 6px;         /* square-ish */
+}
+
+.card.call-to-action ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card.call-to-action li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.card.call-to-action li::before {
+  content: '✓';
+  font-weight: 400;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+/* ---------- mobile ---------- */
+
+@media (max-width: 700px) {
+  .card.block {
+    padding: 32px 24px;
+  }
+
+  .card.call-to-action .card-row {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .card.call-to-action h4 {
+    font-size: 1.75rem;
+  }
+}

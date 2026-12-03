@@ -19,8 +19,10 @@ export default function decorate(block) {
         description.textContent=content.textContent.trim();
         description.hidden=true;
 
+            
         trigger.addEventListener('click', () => {
-            const expanded=trigger.setAttribute('aria-expanded','true');
+            const expanded=trigger.getAttribute('aria-expanded')==='true';
+            
 
             accordion.querySelectorAll('accordion-panel').forEach((p) => {
                 p.hidden=true;
@@ -34,8 +36,6 @@ export default function decorate(block) {
                 trigger.setAttribute('aria-expanded','true');
                 description.hidden=false;
             }
-
-
             
 
 
